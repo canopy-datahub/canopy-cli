@@ -84,6 +84,11 @@ STACKS = {
     "TransferFamily": {
         "template": "modules/TransferFamily.yaml",
     },
+    # Only while the environment is frozen: stops the database again after AWS
+    # restarts it. Delete this stack before bringing the environment back.
+    "DbAutoStop": {
+        "template": "modules/DbAutoStop.yaml",
+    },
 }
 
 
